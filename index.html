@@ -1,60 +1,124 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Personal Website</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Karishma V L</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
-
 <body>
 
-    <header>
-        <h1>My Personal Website</h1>
-        <p>Welcome to my profile</p>
-    </header>
+<header class="header">
+    <a href="index.html" class="logo">Karishma<span>.</span></a>
 
-    <nav>
-        <a href="index.html">Home</a>
+    <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+
+    <nav class="navbar">
+        <a href="index.html" class="active">Home</a>
         <a href="resume.html">Resume</a>
         <a href="biodata.html">Bio-data</a>
     </nav>
+</header>
 
-    <div class="container">
+<main>
+    <section class="hero">
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO MY PERSONAL WEBSITE</p>
 
-        <h2>Hello, I am  Karishma V L</h2>
+            <h1>Hello, I'm <span>Karishma V L</span></h1>
 
-        <p>
-            I am currently pursuing Bachelor of Engineering
-            in Computer Science and Engineering.
-        </p>
+            <h2>Computer Science Engineering Student</h2>
 
-        <p>
-            I created this website as part of my Web
-            Technology practical assignment. This website
-            contains my personal information, resume and bio-data.
-        </p>
+            <p class="intro">
+                I am a third-year Computer Science and Engineering
+                student at KLE Institute Of Technology. I am interested
+                in learning new technologies, improving my technical
+                knowledge and developing my skills.
+            </p>
 
-        <h3>My Interests</h3>
+            <div class="hero-buttons">
+                <a href="resume.html" class="btn primary">View My Resume</a>
+                <a href="biodata.html" class="btn secondary">My Bio-data</a>
+            </div>
+        </div>
 
-        <ul>
-            <li>Learning Programming</li>
-            <li>Web Development</li>
-            <li>Computer Technology</li>
-            <li>Reading and Learning New Things</li>
-        </ul>
+        <div class="hero-visual">
+            <div class="profile-circle">
+                <span>KL</span>
+            </div>
+            <h2>Karishma V L</h2>
+            <p>BE – Computer Science and Engineering</p>
+            <div class="student-tag">3rd Year Student</div>
+        </div>
+    </section>
 
-        <button onclick="display()">Click Here</button>
+    <section class="section">
+        <div class="section-heading">
+            <p class="small-heading">GET TO KNOW ME</p>
+            <h2>About Me</h2>
+        </div>
 
-        <p id="demo"></p>
+        <div class="about-card">
+            <div class="about-icon">🎓</div>
+            <div>
+                <h3>My Education</h3>
+                <p>
+                    Currently pursuing BE in Computer Science and
+                    Engineering at KLE Institute Of Technology.
+                </p>
+            </div>
+        </div>
 
-    </div>
+        <div class="about-card">
+            <div class="about-icon">💻</div>
+            <div>
+                <h3>My Interests</h3>
+                <p>
+                    Programming, computer science, technology and
+                    developing practical projects.
+                </p>
+            </div>
+        </div>
 
-    <footer>
-        <p>Created by Karishma V L| CSE Department</p>
-    </footer>
+        <div class="about-card">
+            <div class="about-icon">🌟</div>
+            <div>
+                <h3>My Goal</h3>
+                <p>
+                    To continuously learn, develop my abilities and
+                    build a successful career.
+                </p>
+            </div>
+        </div>
+    </section>
 
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <script src="script.js"></script>
+    <section class="quick-links">
+        <h2>Explore My Profile</h2>
+        <p>Learn more about my qualifications and personal details.</p>
+
+        <div class="link-cards">
+            <a href="resume.html" class="link-card">
+                <span>📄</span>
+                <h3>My Resume</h3>
+                <p>View my education, skills and projects.</p>
+                <strong>Explore →</strong>
+            </a>
+
+            <a href="biodata.html" class="link-card">
+                <span>👤</span>
+                <h3>My Bio-data</h3>
+                <p>View my personal and academic information.</p>
+                <strong>Explore →</strong>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>© <span class="year"></span> Karishma V L | Personal Portfolio</p>
+</footer>
 
 </body>
 </html>

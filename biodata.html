@@ -1,74 +1,165 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Bio-data</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bio-data | Karishma V L</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
-
 <body>
 
-<header>
-    <h1>My Bio-data</h1>
-    <p>Personal Information</p>
+<header class="header">
+    <a href="index.html" class="logo">Karishma<span>.</span></a>
+
+    <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html" class="active">Bio-data</a>
+    </nav>
 </header>
 
-<nav>
-    <a href="index.html">Home</a>
-    <a href="resume.html">Resume</a>
-    <a href="biodata.html">Bio-data</a>
-</nav>
+<main class="page-container">
 
-<div class="container">
+    <section class="page-banner">
+        <p class="small-heading">A LITTLE ABOUT ME</p>
+        <h1>My Bio-data</h1>
+        <p>Personal Information and Background</p>
+    </section>
 
-    <h2>Personal Details</h2>
+    <section class="profile-section">
 
-    <p><b>Name:</b> Karishma V L</p>
+        <div class="profile-card">
+            <div class="large-avatar">KL</div>
+            <h2>Karishma V L</h2>
+            <p>Computer Science and Engineering Student</p>
+            <span class="student-tag">3rd Year</span>
+        </div>
 
-    <p><b>USN:</b> 2KE24CS053</p>
+        <div class="details-panel">
+            <div class="section-heading left-heading">
+                <p class="small-heading">BASIC INFORMATION</p>
+                <h2>Personal Details</h2>
+            </div>
 
-    <p><b>College:</b> KLE Institute Of Technology</p>
+            <div class="details-grid">
 
-    <p><b>Department:</b> Computer Science and Engineering</p>
+                <div class="detail-item">
+                    <span>👤</span>
+                    <div>
+                        <small>Full Name</small>
+                        <h3>Karishma V L</h3>
+                    </div>
+                </div>
 
-    <p><b>Year:</b> 3rd Year</p>
+                <div class="detail-item">
+                    <span>🆔</span>
+                    <div>
+                        <small>USN</small>
+                        <h3>2KE24CS053</h3>
+                    </div>
+                </div>
 
-    <p><b>Hometown:</b> Gadag</p>
+                <div class="detail-item">
+                    <span>🏛️</span>
+                    <div>
+                        <small>College</small>
+                        <h3>KLE Institute Of Technology</h3>
+                    </div>
+                </div>
 
-    <p><b>Nationality:</b> Indian</p>
+                <div class="detail-item">
+                    <span>💻</span>
+                    <div>
+                        <small>Department</small>
+                        <h3>Computer Science and Engineering</h3>
+                    </div>
+                </div>
 
-    <h2>Languages Known</h2>
+                <div class="detail-item">
+                    <span>🎓</span>
+                    <div>
+                        <small>Year</small>
+                        <h3>3rd Year</h3>
+                    </div>
+                </div>
 
-    <ul>
-        <li>Kannada</li>
-        <li>English</li>
-        <li>Hindi</li>
-    </ul>
+                <div class="detail-item">
+                    <span>📍</span>
+                    <div>
+                        <small>Hometown</small>
+                        <h3>Gadag</h3>
+                    </div>
+                </div>
 
-    <h2>Hobbies</h2>
+                <div class="detail-item">
+                    <span>🌍</span>
+                    <div>
+                        <small>Nationality</small>
+                        <h3>Indian</h3>
+                    </div>
+                </div>
 
-    <ul>
-        <li>Reading</li>
-        <li>Learning new things</li>
-        <li>Listening to music</li>
-        <li>Exploring technology</li>
-    </ul>
+            </div>
+        </div>
 
-    <h2>Declaration</h2>
+    </section>
 
-    <p>
-        I hereby declare that the information
-        provided above is true and correct
-        to the best of my knowledge.
-    </p>
+    <section class="content-section">
+        <div class="section-heading">
+            <p class="small-heading">COMMUNICATION</p>
+            <h2>Languages Known</h2>
+        </div>
 
-    <p><b>Place:</b> Gadag</p>
-    <p><b>Name:</b> Karishma V L</p>
+        <div class="language-grid">
+            <div class="language-card">
+                <span>ಕ</span>
+                <h3>Kannada</h3>
+            </div>
 
-</div>
+            <div class="language-card">
+                <span>A</span>
+                <h3>English</h3>
+            </div>
+        </div>
+    </section>
 
-<footer>
-    <p>My Personal Bio-data</p>
+    <section class="content-section">
+        <div class="section-heading">
+            <p class="small-heading">MY ACADEMIC JOURNEY</p>
+            <h2>Education Summary</h2>
+        </div>
+
+        <div class="summary-grid">
+
+            <div class="summary-card">
+                <h3>BE</h3>
+                <p>Computer Science</p>
+                <strong>Currently Pursuing</strong>
+            </div>
+
+            <div class="summary-card">
+                <h3>PUC</h3>
+                <p>Alvas PU College</p>
+                <strong>92% | 2024</strong>
+            </div>
+
+            <div class="summary-card">
+                <h3>SSLC</h3>
+                <p>Sri Rajeshwari Vidyaniketan</p>
+                <strong>80% | 2022</strong>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>© <span class="year"></span> Karishma V L | Personal Portfolio</p>
 </footer>
 
 </body>
